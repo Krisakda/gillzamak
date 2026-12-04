@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | กฤษศักดิ์ดา ทาทอง</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{ink:'#0c1022',panel:'#151a33',line:'#262d52',lilac:'#a5b4fc',amber:'#fbbf24'},fontFamily:{sans:['Prompt','sans-serif']}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>html{scroll-behavior:smooth}:focus-visible{outline:2px solid #a5b4fc;outline-offset:3px}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}</style>
+</head>
+<body class="bg-ink text-slate-200 font-sans antialiased min-h-screen flex flex-col">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-ink/90 backdrop-blur border-b border-line">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-white text-lg">กฤษศักดิ์ดา <span class="text-lilac font-light">Portfolio</span></a>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-line" aria-label="เปิดเมนู" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <!-- เมนูลิงก์ 5 หน้า อยู่มุมขวาบน -->
+    <ul id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-ink md:bg-transparent border-b md:border-0 border-line flex-col md:flex-row gap-1 md:gap-2 p-4 md:p-0 text-sm">
+      <li><a href="index.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">หน้าแรก</a></li>
+      <li><a href="about.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">เกี่ยวกับฉัน</a></li>
+      <li><a href="projects.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">ผลงาน</a></li>
+      <li><a href="activities.html" aria-current="page" class="block px-4 py-2 rounded-lg transition text-lilac bg-panel font-medium">กิจกรรมและเกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">ติดต่อ</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-14">
+  <h1 class="text-3xl md:text-5xl font-bold text-white">กิจกรรมและเกียรติบัตร</h1>
+  <p class="mt-3 text-slate-400">คลิกที่รูปเพื่อขยายดูภาพขนาดใหญ่</p>
+  <h2 class="text-2xl font-semibold text-white mt-12 mb-6">แกลเลอรีกิจกรรม</h2>
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-5">
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการวิทยาศาสตร์" class="lb w-full aspect-square object-cover rounded-2xl border border-line cursor-zoom-in hover:opacity-90 transition" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-400 mt-2">ค่ายวิชาการวิทยาศาสตร์</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมจิตอาสาพัฒนาชุมชน" class="lb w-full aspect-square object-cover rounded-2xl border border-line cursor-zoom-in hover:opacity-90 transition" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-400 mt-2">กิจกรรมจิตอาสาพัฒนาชุมชน</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=80" alt="โครงการปลูกป่าชายเลน" class="lb w-full aspect-square object-cover rounded-2xl border border-line cursor-zoom-in hover:opacity-90 transition" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-400 mt-2">โครงการปลูกป่าชายเลน</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="ติวหนังสือให้น้องในโรงเรียน" class="lb w-full aspect-square object-cover rounded-2xl border border-line cursor-zoom-in hover:opacity-90 transition" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-400 mt-2">ติวหนังสือให้น้องในโรงเรียน</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-5.jpg -->
+      <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมส่งเสริมการอ่านห้องสมุด" class="lb w-full aspect-square object-cover rounded-2xl border border-line cursor-zoom-in hover:opacity-90 transition" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-400 mt-2">กิจกรรมส่งเสริมการอ่านห้องสมุด</figcaption></figure>
+    <figure><!-- เปลี่ยนเป็นรูปกิจกรรมของคุณ: images/activity-6.jpg -->
+      <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="ค่ายพัฒนาทักษะผู้นำ" class="lb w-full aspect-square object-cover rounded-2xl border border-line cursor-zoom-in hover:opacity-90 transition" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-400 mt-2">ค่ายพัฒนาทักษะผู้นำ</figcaption></figure>
+  </div>
+  <h2 class="text-2xl font-semibold text-white mt-16 mb-6">เกียรติบัตร</h2>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <figure class="bg-panel border border-line rounded-2xl p-3"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/certificate-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรชนะเลิศ โครงงานวิทยาศาสตร์" class="lb w-full aspect-[4/3] object-cover rounded-lg cursor-zoom-in" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-300 mt-3 px-1">เกียรติบัตรชนะเลิศ โครงงานวิทยาศาสตร์</figcaption></figure>
+    <figure class="bg-panel border border-line rounded-2xl p-3"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/certificate-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรผ่านการอบรมการเขียนโปรแกรม" class="lb w-full aspect-[4/3] object-cover rounded-lg cursor-zoom-in" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-300 mt-3 px-1">เกียรติบัตรผ่านการอบรมการเขียนโปรแกรม</figcaption></figure>
+    <figure class="bg-panel border border-line rounded-2xl p-3"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/certificate-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรเข้าร่วมค่ายวิชาการ" class="lb w-full aspect-[4/3] object-cover rounded-lg cursor-zoom-in" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-300 mt-3 px-1">เกียรติบัตรเข้าร่วมค่ายวิชาการ</figcaption></figure>
+    <figure class="bg-panel border border-line rounded-2xl p-3"><!-- เปลี่ยนเป็นรูปเกียรติบัตรของคุณ: images/certificate-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรจิตอาสา 50 ชั่วโมง" class="lb w-full aspect-[4/3] object-cover rounded-lg cursor-zoom-in" loading="lazy" tabindex="0">
+      <figcaption class="text-sm text-slate-300 mt-3 px-1">เกียรติบัตรจิตอาสา 50 ชั่วโมง</figcaption></figure>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="ภาพขยาย">
+  <button id="lbClose" class="absolute top-4 right-4 w-11 h-11 rounded-full bg-panel text-white text-xl" aria-label="ปิด">✕</button>
+  <figure class="max-w-5xl w-full"><img id="lbImg" src="" alt="" class="w-full max-h-[80vh] object-contain rounded-lg"><figcaption id="lbCap" class="text-center text-slate-300 mt-3"></figcaption></figure>
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="border-t border-line mt-20">
+  <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row gap-3 justify-between text-sm text-slate-400">
+    <p>นายกฤษศักดิ์ดา ทาทอง · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+    <p>Portfolio สำหรับยื่นสมัครรอบ Portfolio (TCAS) · © 2026</p>
+  </div>
+</footer>
+<script>
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('menu');
+mb.addEventListener('click',()=>{const h=mn.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!h));});
+
+const lb=document.getElementById('lightbox');
+function openLb(i){document.getElementById('lbImg').src=i.src.replace(/w=\d+/,'w=1600');document.getElementById('lbImg').alt=i.alt;document.getElementById('lbCap').textContent=i.alt;lb.classList.remove('hidden');document.getElementById('lbClose').focus();}
+function closeLb(){lb.classList.add('hidden');}
+document.querySelectorAll('.lb').forEach(i=>{i.addEventListener('click',()=>openLb(i));i.addEventListener('keydown',e=>{if(e.key==='Enter')openLb(i);});});
+document.getElementById('lbClose').addEventListener('click',closeLb);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
+
+</script>
+</body>
+</html>

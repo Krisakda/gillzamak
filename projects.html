@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | กฤษศักดิ์ดา ทาทอง</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{ink:'#0c1022',panel:'#151a33',line:'#262d52',lilac:'#a5b4fc',amber:'#fbbf24'},fontFamily:{sans:['Prompt','sans-serif']}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>html{scroll-behavior:smooth}:focus-visible{outline:2px solid #a5b4fc;outline-offset:3px}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}</style>
+</head>
+<body class="bg-ink text-slate-200 font-sans antialiased min-h-screen flex flex-col">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-ink/90 backdrop-blur border-b border-line">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-white text-lg">กฤษศักดิ์ดา <span class="text-lilac font-light">Portfolio</span></a>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-line" aria-label="เปิดเมนู" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <!-- เมนูลิงก์ 5 หน้า อยู่มุมขวาบน -->
+    <ul id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-ink md:bg-transparent border-b md:border-0 border-line flex-col md:flex-row gap-1 md:gap-2 p-4 md:p-0 text-sm">
+      <li><a href="index.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">หน้าแรก</a></li>
+      <li><a href="about.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">เกี่ยวกับฉัน</a></li>
+      <li><a href="projects.html" aria-current="page" class="block px-4 py-2 rounded-lg transition text-lilac bg-panel font-medium">ผลงาน</a></li>
+      <li><a href="activities.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">กิจกรรมและเกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">ติดต่อ</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-14">
+  <h1 class="text-3xl md:text-5xl font-bold text-white">ผลงานและโครงงาน</h1>
+  <p class="mt-3 text-slate-400">เลือกหมวดหมู่เพื่อกรองผลงาน และกด “ดูรายละเอียด” เพื่อเปิดรายละเอียดเพิ่มเติม</p>
+  <div id="filters" class="mt-8 flex flex-wrap gap-2" role="group" aria-label="กรองหมวดหมู่ผลงาน">
+    <button data-f="all" class="f px-4 py-2 rounded-full text-sm border border-lilac bg-lilac text-ink font-medium">ทั้งหมด</button>
+    <button data-f="academic" class="f px-4 py-2 rounded-full text-sm border border-line text-slate-300 hover:border-lilac">วิชาการ</button>
+    <button data-f="activity" class="f px-4 py-2 rounded-full text-sm border border-line text-slate-300 hover:border-lilac">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="proj group rounded-2xl overflow-hidden bg-panel border border-line flex flex-col" data-cat="academic" data-title="แอปติวเลขสำหรับน้อง ม.ต้น" data-tag="วิชาการ" data-detail="พัฒนาด้วย JavaScript ร่วมกับเพื่อน 3 คน มีโจทย์กว่า 200 ข้อ ทดลองใช้กับน้องชั้น ม.2 จำนวน 30 คน พบว่าคะแนนเฉลี่ยหลังใช้งานสูงขึ้นประมาณ 15%">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/project-1.jpg (ใช้รูปเดียวกันแสดงในป๊อปอัป) -->
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="แอปติวเลขสำหรับน้อง ม.ต้น" class="w-full aspect-video object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <p class="text-xs text-lilac">วิชาการ</p>
+        <h3 class="font-semibold text-white mt-1">แอปติวเลขสำหรับน้อง ม.ต้น</h3>
+        <p class="text-sm text-slate-400 mt-2 flex-1">เว็บแอปฝึกโจทย์คณิตศาสตร์ พร้อมเฉลยทีละขั้น</p>
+        <button class="open mt-4 self-start px-4 py-2 rounded-lg border border-line text-sm text-white hover:border-lilac hover:text-lilac transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj group rounded-2xl overflow-hidden bg-panel border border-line flex flex-col" data-cat="academic" data-title="เซนเซอร์ตรวจคุณภาพน้ำ" data-tag="วิชาการ" data-detail="ใช้บอร์ดไมโครคอนโทรลเลอร์และเซนเซอร์ราคาประหยัด เก็บข้อมูลน้ำในคลองใกล้โรงเรียนตลอด 2 เดือน เข้าร่วมประกวดโครงงานวิทยาศาสตร์ระดับเขตพื้นที่">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/project-2.jpg (ใช้รูปเดียวกันแสดงในป๊อปอัป) -->
+      <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="เซนเซอร์ตรวจคุณภาพน้ำ" class="w-full aspect-video object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <p class="text-xs text-lilac">วิชาการ</p>
+        <h3 class="font-semibold text-white mt-1">เซนเซอร์ตรวจคุณภาพน้ำ</h3>
+        <p class="text-sm text-slate-400 mt-2 flex-1">โครงงานวิทยาศาสตร์วัดค่า pH และความขุ่นของน้ำ</p>
+        <button class="open mt-4 self-start px-4 py-2 rounded-lg border border-line text-sm text-white hover:border-lilac hover:text-lilac transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj group rounded-2xl overflow-hidden bg-panel border border-line flex flex-col" data-cat="academic" data-title="เว็บไซต์ห้องสมุดโรงเรียน" data-tag="วิชาการ" data-detail="ออกแบบหน้าเว็บและฐานข้อมูลรายชื่อหนังสือ ช่วยให้ค้นหาหนังสือได้เร็วขึ้น ใช้จริงในห้องสมุดภาคเรียนที่ 1">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/project-3.jpg (ใช้รูปเดียวกันแสดงในป๊อปอัป) -->
+      <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=800&q=80" alt="เว็บไซต์ห้องสมุดโรงเรียน" class="w-full aspect-video object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <p class="text-xs text-lilac">วิชาการ</p>
+        <h3 class="font-semibold text-white mt-1">เว็บไซต์ห้องสมุดโรงเรียน</h3>
+        <p class="text-sm text-slate-400 mt-2 flex-1">ระบบค้นหาและยืมหนังสือออนไลน์</p>
+        <button class="open mt-4 self-start px-4 py-2 rounded-lg border border-line text-sm text-white hover:border-lilac hover:text-lilac transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj group rounded-2xl overflow-hidden bg-panel border border-line flex flex-col" data-cat="activity" data-title="ค่ายพัฒนาทักษะผู้นำ" data-tag="กิจกรรม" data-detail="รับผิดชอบการวางแผน แบ่งงานทีมงาน 15 คน และสรุปผลประเมิน ผู้เข้าร่วมพึงพอใจเฉลี่ย 4.6 จาก 5">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/project-4.jpg (ใช้รูปเดียวกันแสดงในป๊อปอัป) -->
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="ค่ายพัฒนาทักษะผู้นำ" class="w-full aspect-video object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <p class="text-xs text-lilac">กิจกรรม</p>
+        <h3 class="font-semibold text-white mt-1">ค่ายพัฒนาทักษะผู้นำ</h3>
+        <p class="text-sm text-slate-400 mt-2 flex-1">หัวหน้าทีมจัดค่ายให้ผู้เข้าร่วมกว่า 120 คน</p>
+        <button class="open mt-4 self-start px-4 py-2 rounded-lg border border-line text-sm text-white hover:border-lilac hover:text-lilac transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj group rounded-2xl overflow-hidden bg-panel border border-line flex flex-col" data-cat="activity" data-title="โปสเตอร์รณรงค์ลดขยะพลาสติก" data-tag="สร้างสรรค์" data-detail="ออกแบบโปสเตอร์ชุด 5 แบบ ติดตั้งทั่วโรงเรียน ร่วมกับโครงการคัดแยกขยะ ทำให้ปริมาณขยะพลาสติกในโรงอาหารลดลง">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/project-5.jpg (ใช้รูปเดียวกันแสดงในป๊อปอัป) -->
+      <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80" alt="โปสเตอร์รณรงค์ลดขยะพลาสติก" class="w-full aspect-video object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <p class="text-xs text-lilac">สร้างสรรค์</p>
+        <h3 class="font-semibold text-white mt-1">โปสเตอร์รณรงค์ลดขยะพลาสติก</h3>
+        <p class="text-sm text-slate-400 mt-2 flex-1">ผลงานออกแบบกราฟิกรณรงค์ในโรงเรียน</p>
+        <button class="open mt-4 self-start px-4 py-2 rounded-lg border border-line text-sm text-white hover:border-lilac hover:text-lilac transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+    <article class="proj group rounded-2xl overflow-hidden bg-panel border border-line flex flex-col" data-cat="activity" data-title="นำเสนอโครงงานเวทีนักเรียน" data-tag="สร้างสรรค์" data-detail="นำเสนอโครงงานภาษาไทยและอังกฤษต่อคณะกรรมการ ได้รับรางวัลชมเชยและคำแนะนำจากวิทยากรผู้เชี่ยวชาญ">
+      <!-- เปลี่ยนเป็นรูปหน้าปกผลงานของคุณ: images/project-6.jpg (ใช้รูปเดียวกันแสดงในป๊อปอัป) -->
+      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="นำเสนอโครงงานเวทีนักเรียน" class="w-full aspect-video object-cover" loading="lazy">
+      <div class="p-5 flex flex-col flex-1">
+        <p class="text-xs text-lilac">สร้างสรรค์</p>
+        <h3 class="font-semibold text-white mt-1">นำเสนอโครงงานเวทีนักเรียน</h3>
+        <p class="text-sm text-slate-400 mt-2 flex-1">ตัวแทนโรงเรียนนำเสนอผลงานบนเวที</p>
+        <button class="open mt-4 self-start px-4 py-2 rounded-lg border border-line text-sm text-white hover:border-lilac hover:text-lilac transition">ดูรายละเอียด</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Modal รายละเอียดผลงาน -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/80 p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="max-w-3xl mx-auto mt-8 bg-panel border border-line rounded-2xl overflow-hidden">
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+    <div class="p-6 md:p-8">
+      <p id="mTag" class="text-xs text-lilac"></p>
+      <h2 id="mTitle" class="text-2xl font-semibold text-white mt-1"></h2>
+      <p id="mDetail" class="mt-4 text-slate-300 leading-relaxed"></p>
+      <button id="mClose" class="mt-6 px-5 py-2 rounded-lg bg-lilac text-ink font-medium hover:bg-white transition">ปิด</button>
+    </div>
+  </div>
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="border-t border-line mt-20">
+  <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row gap-3 justify-between text-sm text-slate-400">
+    <p>นายกฤษศักดิ์ดา ทาทอง · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+    <p>Portfolio สำหรับยื่นสมัครรอบ Portfolio (TCAS) · © 2026</p>
+  </div>
+</footer>
+<script>
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('menu');
+mb.addEventListener('click',()=>{const h=mn.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!h));});
+
+const fb=document.querySelectorAll('.f'),items=document.querySelectorAll('.proj');
+fb.forEach(b=>b.addEventListener('click',()=>{
+  fb.forEach(x=>x.className='f px-4 py-2 rounded-full text-sm border border-line text-slate-300 hover:border-lilac');
+  b.className='f px-4 py-2 rounded-full text-sm border border-lilac bg-lilac text-ink font-medium';
+  items.forEach(i=>i.classList.toggle('hidden',b.dataset.f!=='all'&&i.dataset.cat!==b.dataset.f));
+}));
+const m=document.getElementById('modal');
+function closeM(){m.classList.add('hidden');document.body.style.overflow='';}
+items.forEach(i=>i.querySelector('.open').addEventListener('click',()=>{
+  const im=i.querySelector('img');
+  document.getElementById('mImg').src=im.src.replace('w=800','w=1400');
+  document.getElementById('mImg').alt=im.alt;
+  document.getElementById('mTag').textContent=i.dataset.tag;
+  document.getElementById('mTitle').textContent=i.dataset.title;
+  document.getElementById('mDetail').textContent=i.dataset.detail;
+  m.classList.remove('hidden');document.body.style.overflow='hidden';
+  document.getElementById('mClose').focus();
+}));
+document.getElementById('mClose').addEventListener('click',closeM);
+m.addEventListener('click',e=>{if(e.target===m)closeM();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();});
+
+</script>
+</body>
+</html>

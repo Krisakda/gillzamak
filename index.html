@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | กฤษศักดิ์ดา ทาทอง</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{ink:'#0c1022',panel:'#151a33',line:'#262d52',lilac:'#a5b4fc',amber:'#fbbf24'},fontFamily:{sans:['Prompt','sans-serif']}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>html{scroll-behavior:smooth}:focus-visible{outline:2px solid #a5b4fc;outline-offset:3px}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}</style>
+</head>
+<body class="bg-ink text-slate-200 font-sans antialiased min-h-screen flex flex-col">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-ink/90 backdrop-blur border-b border-line">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-semibold text-white text-lg">กฤษศักดิ์ดา <span class="text-lilac font-light">Portfolio</span></a>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-line" aria-label="เปิดเมนู" aria-expanded="false">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <!-- เมนูลิงก์ 5 หน้า อยู่มุมขวาบน -->
+    <ul id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-ink md:bg-transparent border-b md:border-0 border-line flex-col md:flex-row gap-1 md:gap-2 p-4 md:p-0 text-sm">
+      <li><a href="index.html" aria-current="page" class="block px-4 py-2 rounded-lg transition text-lilac bg-panel font-medium">หน้าแรก</a></li>
+      <li><a href="about.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">เกี่ยวกับฉัน</a></li>
+      <li><a href="projects.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">ผลงาน</a></li>
+      <li><a href="activities.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">กิจกรรมและเกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block px-4 py-2 rounded-lg transition text-slate-300 hover:text-white hover:bg-panel">ติดต่อ</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="flex-1">
+
+<section class="max-w-6xl mx-auto px-5 pt-14 md:pt-20 grid md:grid-cols-5 gap-10 items-center">
+  <div class="md:col-span-3 order-2 md:order-1">
+    <p class="text-slate-400 mb-3">Portfolio สำหรับสมัครเข้ามหาวิทยาลัย รอบ TCAS</p>
+    <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight">สวัสดีครับ<br>
+      ผม นายกฤษศักดิ์ดา&nbsp;</h1>
+    <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight">ทาทอง</h1>
+    <p class="mt-5 text-lg text-slate-300 max-w-xl leading-relaxed">นักเรียนชั้นมัธยมศึกษาปีที่ 5 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา&nbsp;</p>
+    
+    <!-- เปลี่ยนคณะ/สาขาเป้าหมายได้ที่นี่ -->
+    <div class="mt-6 inline-block rounded-xl border border-amber/40 bg-amber/10 px-4 py-3 text-amber">
+      เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมไฟฟ้า
+    </div>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="projects.html" class="px-6 py-3 rounded-xl bg-lilac text-ink font-semibold hover:bg-white transition">ดูผลงานของฉัน</a>
+      <a href="contact.html" class="px-6 py-3 rounded-xl border border-line text-white hover:border-lilac transition">ติดต่อฉัน</a>
+    </div>
+  </div>
+  <div class="md:col-span-2 order-1 md:order-2 mx-auto w-64 md:w-full max-w-sm">
+    <div class="rounded-t-full overflow-hidden border-4 border-line bg-panel">
+      <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+      <img src="images/IMG_4027.PNG" alt="รูปโปรไฟล์นักเรียน" class="w-full aspect-[3/4] object-cover">
+    </div>
+  </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-5 mt-20">
+  <div class="flex items-end justify-between mb-8">
+    <h2 class="text-2xl md:text-3xl font-semibold text-white">ผลงานเด่น 3 ชิ้น</h2>
+    <a href="projects.html" class="text-lilac hover:text-white text-sm">ดูผลงานทั้งหมด</a>
+  </div>
+  <div class="grid md:grid-cols-3 gap-6">
+    <a href="projects.html" class="group block rounded-2xl overflow-hidden bg-panel border border-line hover:border-lilac transition">
+      <!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project-cover.jpg -->
+      <img src="images/IMG_0210.JPG" alt="แอปติวเลขสำหรับน้อง ม.ต้น" class="w-full aspect-video object-cover group-hover:opacity-90 transition" loading="lazy">
+    <div class="p-5"><p class="text-xs text-lilac mb-1">กิจกรรม&nbsp;</p>
+      <h3 class="font-semibold text-white">สร้างสัมพันธ์รุ่นพี่รุ่นน้อง 2569</h3>
+      <p class="text-sm text-slate-400 mt-2">&nbsp;รับบทบาทหัวหน้าในการวางแผนและดำเนินกิจกรรมเฉลยสายรหัส สร้างความอบอุ่นให้พี่น้องสายวิทย์สุขภาพ (ม.4/1,ม.5/1,ม.6/1)&nbsp;</p>
+      </div>
+    </a>
+    <a href="projects.html" class="group block rounded-2xl overflow-hidden bg-panel border border-line hover:border-lilac transition">
+      <!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project-cover.jpg -->
+      <img src="images/IMG_3546.JPG" alt="โครงงานวิทยาศาสตร์: ตรวจวัดคุณภาพน้ำ" class="w-full aspect-video object-cover group-hover:opacity-90 transition" loading="lazy">
+      <div class="p-5"><p class="text-xs text-lilac mb-1">กิจกรรม&nbsp;</p>
+      <h3 class="font-semibold text-white">กีฬาสี 2569&nbsp;</h3>
+      <p class="text-sm text-slate-400 mt-2">&nbsp;ทำหน้าที่สตาฟควบคุม ดูแลความเรียบร้อยและคอยอำนวยความสะดวกให้ขบวนพาเหรด คณะอินทนิล ในธีมมัทนะพาธา </p>
+      
+    </a>
+    <a href="projects.html" class="group block rounded-2xl overflow-hidden bg-panel border border-line hover:border-lilac transition">
+      <!-- เปลี่ยนเป็นรูปปกผลงานของคุณ: images/project-cover.jpg -->
+      <img src="images/IMG_2389.JPG" alt="ค่ายพัฒนาทักษะผู้นำ" class="w-full aspect-video object-cover group-hover:opacity-90 transition" loading="lazy">
+      <div class="p-5"><p class="text-xs text-lilac mb-1">กิจกรรม</p><h3 class="font-semibold text-white">รด.จิตอาสา รพ.พระมงกุฎ 2569&nbsp;</h3>
+        <p class="text-sm text-slate-400 mt-2"> &nbsp;ปฏิบัติหน้าที่ในฐานะ รด.จิตอาสา ที่โรงพยาบาลพระมงกุฎเกล้า ทุกวันพฤหัสบดี ตลอด 4 สัปดาห์ โดยหน้าที่คือคอยดูแลและอำนวยความสะดวกให้ผู้ป่วย&nbsp;&nbsp;</p>
+        
+    </div>
+    </a>
+  </div>
+</section>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="border-t border-line mt-20">
+  <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row gap-3 justify-between text-sm text-slate-400">
+    <p>นายกฤษศักดิ์ดา ทาทอง · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+    <p>Portfolio สำหรับยื่นสมัครรอบ Portfolio (TCAS) · © 2026</p>
+  </div>
+</footer>
+<script>
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('menu');
+mb.addEventListener('click',()=>{const h=mn.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!h));});
+
+</script>
+</body>
+</html>
